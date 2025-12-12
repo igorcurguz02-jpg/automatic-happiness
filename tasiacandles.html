@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tasia Candles</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* ====== BASE ====== */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Montserrat',sans-serif;color:#fff;background:#111;scroll-behavior:smooth;}
+h1,h2,h3{font-family:'Playfair Display',serif;}
+a{text-decoration:none;color:inherit;}
+/* ====== HEADER ====== */
+header{position:relative;height:100vh;background:url('images/hero.jpg') center/cover no-repeat;display:flex;justify-content:center;align-items:center;text-align:center;}
+header::after{content:"";position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.6);}
+.logo{position:absolute;top:20px;left:20px;width:150px;z-index:2;}
+.hero-content{position:relative;z-index:2;max-width:90%;}
+.hero-content h1{font-size:3rem;color:#D4A373;margin-bottom:15px;opacity:0;transform:translateY(30px);animation:fadeInUp 1s forwards;}
+.hero-content p{font-size:1.3rem;color:#fff;opacity:0;transform:translateY(30px);animation:fadeInUp 1s 0.4s forwards;}
+.btn-hero{display:inline-block;padding:12px 35px;margin-top:20px;background:#D4A373;color:#111;border-radius:6px;font-weight:600;transition:0.3s;opacity:0;transform:translateY(30px);animation:fadeInUp 1s 0.8s forwards;}
+.btn-hero:hover{background:#b47a57;transform:scale(1.05);}
+/* ====== SECTIONS ====== */
+section{padding:80px 20px;max-width:1000px;margin:0 auto;opacity:0;transform:translateY(30px);transition:1s;position:relative;}
+section h2{text-align:center;font-size:2.5rem;margin-bottom:20px;color:#D4A373;}
+section p{text-align:center;font-size:1.1rem;margin-bottom:20px;color:#ddd;line-height:1.6;}
+/* ====== FEATURES ====== */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;margin-top:40px;}
+.feature-card{background:#1c1c1c;padding:25px;border-radius:15px;text-align:center;box-shadow:0 5px 20px rgba(0,0,0,0.3);transition:transform 0.3s, box-shadow 0.3s;}
+.feature-card:hover{transform:translateY(-10px);box-shadow:0 10px 30px rgba(0,0,0,0.5);}
+.feature-card h3{font-size:1.4rem;margin-bottom:10px;color:#D4A373;}
+.feature-card p{color:#ccc;}
+/* ====== SLIDER ====== */
+.slider{position:relative;overflow:hidden;border-radius:15px;margin-top:40px;}
+.slides{display:flex;transition:transform 1s ease;}
+.slides img{width:100%;flex-shrink:0;border-radius:15px;transition:transform 0.5s;}
+.slides img:hover{transform:scale(1.03);}
+.slider-buttons{display:flex;justify-content:center;margin-top:20px;gap:10px;}
+.slider-buttons button{width:12px;height:12px;border-radius:50%;border:none;background:#D4A373;opacity:0.6;transition:0.3s;}
+.slider-buttons button.active,.slider-buttons button:hover{opacity:1;}
+/* ====== CTA ====== */
+.btn-cta{display:inline-block;padding:15px 40px;background:#D4A373;color:#111;border-radius:6px;font-weight:600;transition:0.3s;}
+.btn-cta:hover{transform:scale(1.05);background:#b47a57;}
+/* ====== FOOTER ====== */
+footer{background:#111;text-align:center;padding:40px 20px;color:#ccc;}
+footer a{color:#D4A373;margin:0 10px;transition:0.3s;}
+footer a:hover{color:#fff;}
+/* ====== ANIMATIONS ====== */
+@keyframes fadeInUp{to{opacity:1;transform:translateY(0);}}
+@media(max-width:600px){header h1{font-size:2rem;}section h2{font-size:2rem;}}
+</style>
+</head>
+<body>
+
+<header>
+  <img src="images/logo.png" alt="Tasia Candles Logo" class="logo">
+  <div class="hero-content">
+    <h1>TASIA CANDLES</h1>
+    <p>Elegancija, priroda i ručni rad na jednom mestu</p>
+    <a href="#contact" class="btn-hero">Kreirajte svoj poklon</a>
+  </div>
+</header>
+
+<section id="about" class="animate">
+  <h2>Ručno izrađene, ekološke sveće</h2>
+  <p>Naše sveće su od 100% prirodnog sojinog voska i predstavljaju oličenje stila i posvećenosti detaljima. Ne poklanjate samo dekoraciju, već pažljivo kreiranu uspomenu i autentičnu emociju.</p>
+</section>
+
+<section id="features" class="animate">
+  <h2>Zašto Tasia Candles?</h2>
+  <div class="features">
+    <div class="feature-card">
+      <h3>Autentičnost izlivanja</h3>
+      <p>Proces na vodenoj pari obezbeđuje besprekornu čistoću voska i maksimalno sjedinjenje sa najkvalitetnijim mirisnim uljima.</p>
+    </div>
+    <div class="feature-card">
+      <h3>Detalji čine razliku</h3>
+      <p>Svaki komad je ručni rad iz Novog Sada, sa unapređenim fitiljem za optimalno gorenje.</p>
+    </div>
+    <div class="feature-card">
+      <h3>100% prirodni vosak</h3>
+      <p>Garantujemo čisto, sporo i dugotrajno gorenje, bez toksina. Neponovljivi pokloni po Vašem izboru.</p>
+    </div>
+  </div>
+</section>
+
+<section id="products" class="animate">
+  <h2>Naši proizvodi</h2>
+  <div class="slider">
+    <div class="slides">
+      <img src="images/candle1.jpg" alt="Candle 1">
+      <img src="images/candle2.jpg" alt="Candle 2">
+      <img src="images/candle3.jpg" alt="Candle 3">
+      <img src="images/candle4.jpg" alt="Candle 4">
+      <img src="images/candle5.jpg" alt="Candle 5">
+    </div>
+  </div>
+  <div class="slider-buttons">
+    <button class="active"></button>
+    <button></button>
+    <button></button>
+    <button></button>
+    <button></button>
+  </div>
+</section>
+
+<section id="cta" class="animate" style="text-align:center;">
+  <h2>Kreirajte neponovljivi poklon</h2>
+  <p>Vi birate miris i stil, a mi kreiramo poklon koji traje!</p>
+  <a href="#contact" class="btn-cta">Izaberite svoj miris</a>
+</section>
+
+<section id="contact" class="animate">
+  <h2>Kontakt</h2>
+  <p>Email: <a href="mailto:info@tasiacandles.com">info@tasiacandles.com</a></p>
+  <p>Telefon: +381 XX XXX XXXX</p>
+  <p>Pratite nas: <a href="#">Instagram</a> | <a href="#">Facebook</a></p>
+</section>
+
+<footer>
+  <p>&copy; 2025 Tasia Candles | Sva prava zadržana</p>
+</footer>
+
+<script>
+// ===== Scroll animations =====
+const sections = document.querySelectorAll('.animate');
+const observer = new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.style.opacity = 1;
+      entry.target.style.transform = 'translateY(0)';
+    }
+  });
+},{threshold:0.1});
+sections.forEach(sec=>observer.observe(sec));
+
+// ===== Product slider =====
+const slides=document.querySelector('.slides');
+const slideButtons=document.querySelectorAll('.slider-buttons button');
+let currentIndex=0;
+function showSlide(i){
+  slides.style.transform=`translateX(-${i*100}%)`;
+  slideButtons.forEach(b=>b.classList.remove('active'));
+  slideButtons[i].classList.add('active');
+}
+slideButtons.forEach((b,i)=>b.addEventListener('click',()=>{currentIndex=i;showSlide(i);}));
+setInterval(()=>{currentIndex=(currentIndex+1)%5;showSlide(currentIndex);},5000);
+</script>
+
+</body>
+</html>
